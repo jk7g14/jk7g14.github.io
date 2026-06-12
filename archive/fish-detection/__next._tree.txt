@@ -1,0 +1,12 @@
+:HL["/_next/static/chunks/3huoi3co2j74o.css","style"]
+:HL["/_next/static/media/70bc3e132a0a741e-s.p.3t6q91iet4nsy.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/media/archive/fish/kaggle.png","image"]
+:HL["/media/archive/fish/imgnet_samples.png","image"]
+:HL["/media/archive/fish/our_samples.png","image"]
+:HL["/media/archive/fish/yolo_result.png","image"]
+:HL["/media/archive/fish/crop.png","image"]
+:HL["/media/archive/fish/seg.png","image"]
+:HL["/media/archive/fish/result2.png","image"]
+:HL["/media/archive/fish/back-end.png","image"]
+:HL["/media/archive/fish/front-end.png","image"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"archive","param":null,"prefetchHints":0,"slots":{"children":{"name":"slug","param":{"type":"d","key":"fish-detection","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"h42Jkm4-ODHU9RGFLxx8N"}

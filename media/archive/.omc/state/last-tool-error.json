@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"fc-list | grep -iE \\\"pretendard|noto.*cjk|nanum\\\" | head -3; cd /home/james/resume/porfolio-2026/site/public && magick -size 1200x630 xc:'#0a0f1e' \\\\\\n  -fill '#101a30' -draw 'circle 1050,...",
+  "error": "Exit code 1\n/usr/share/fonts/noto-cjk/NotoSansCJK-Light.ttc: Noto Sans CJK JP,Noto Sans CJK JP Light:style=Light,Regular\n/usr/share/fonts/noto-cjk/NotoSerifCJK-ExtraLight.ttc: Noto Serif CJK TC,Noto Serif CJK TC ExtraLight:style=ExtraLight,Regular\n/usr/share/fonts/noto-cjk/NotoSansCJK-DemiLight.ttc: Noto Sans CJK HK,Noto Sans CJK HK DemiLight:style=DemiLight,Regular\nmagick: unable to read font `DejaVu-Sans-Bold' @ warning/annotate.c/RenderType/1026.\nmagick: unable to read font `DejaVu-Sans-Bold ...",
+  "timestamp": "2026-06-12T03:21:44.175Z",
+  "retry_count": 1
+}
