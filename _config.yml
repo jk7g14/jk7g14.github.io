@@ -1,18 +1,22 @@
 # SITE CONFIGURATION
+title: "Jaehun Kim"
+description: "Archive of Jaehun Kim's 2017–2019 machine learning and blockchain posts. Current profile: https://jk7g14.vercel.app/"
+author:
+  name: "Jaehun Kim"
 baseurl: "" # the subpath of your site, e.g. /blog/
-url: "http://example.com" # the base hostname & protocol for your site
+url: "https://jk7g14.github.io" # the base hostname & protocol for your site
 
 # THEME-SPECIFIC CONFIGURATION
 theme_settings:
   # Meta
-  title: jk7g14
+  title: "Jaehun Kim"
   avatar: avatar.png
   gravatar: # Email MD5 hash
-  description: "A website with blog posts and pages" # used by search engines
+  description: "Archive of Jaehun Kim's 2017–2019 machine learning and blockchain posts. Current profile: https://jk7g14.vercel.app/" # used by search engines
 
   # Header and footer text
   header_text: >
-     <p>My Artificial Intelligence and Machine Learning Posts.</p>
+     <p>Archive: machine learning and blockchain posts, 2017–2019.</p>
 
   header_text_feature_image:
   footer_text: >
@@ -29,14 +33,14 @@ theme_settings:
   github: "jk7g14"
   google_plus:
   instagram:
-  linkedin: "https://www.linkedin.com/in/jaehun-kim-290bb8b6"
+  linkedin: "https://www.linkedin.com/in/jaehun-kim-290bb8b6/"
   pinterest:
   reddit:
   soundcloud:
   stack_exchange:  # Full URL
   steam:
   tumblr:
-  twitter: "twitter"
+  twitter:
   wordpress:
   youtube:
 
@@ -71,4 +75,13 @@ highlighter: rouge
 sass:
   sass_dir: _sass
   style: :compressed
-gems: [jekyll-paginate]
+plugins:
+  - jekyll-paginate
+  - jekyll-sitemap
+
+# Not published (junk file kept in repo)
+exclude:
+  - sdfsdfdsf.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

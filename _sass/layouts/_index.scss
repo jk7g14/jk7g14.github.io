@@ -12,6 +12,19 @@
 .call-out p:last-child {
   margin-bottom: 0;
 }
+// Current-profile note above the post list
+.about-block {
+  @extend %padding-regular;
+  @media screen and (max-width: 576px) {
+    padding: $padding-small;
+  }
+  ul {
+    margin-bottom: 1em;
+  }
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
 // Post listing
 .posts {
   .post-teaser {

@@ -5,8 +5,15 @@ permalink: /about/
 feature-img: "img/sample_feature_img_2.png"
 ---
 
-Type Theme is a free and open-source theme for [Jekyll](http://jekyllrb.com/), licensed under the MIT License.
+Jaehun Kim has been a Product Engineer at Wemeet Mobility since November 2026. Previously at Eoding, December 2019 – November 2026.
 
-Head over to the [theme's documentation](https://rohanchandra.github.io/project/type/) for much more information about Type Theme or to install this theme on your own Jekyll site.
+Before that, at Finfra Co., Ltd (January 2017 – December 2019), Jaehun worked as a Deep Learning Engineer. The posts on this site, written 2017–2019, cover machine learning and blockchain projects.
 
-This file is an example of a page in Jekyll, that automatically shows up in the header navigation, you can delete or modify this file freely.
+This site is an archive. The current profile is at [https://jk7g14.vercel.app/](https://jk7g14.vercel.app/).
+
+- [Portfolio](https://jk7g14.vercel.app/)
+- Résumé: [PDF](https://jk7g14.vercel.app/resume.pdf), [JSON](https://jk7g14.vercel.app/resume.json), [Markdown](https://jk7g14.vercel.app/resume.md)
+- [GitHub](https://github.com/jk7g14)
+- [LinkedIn](https://www.linkedin.com/in/jaehun-kim-290bb8b6/)
+
+Last updated: 2026-12-12

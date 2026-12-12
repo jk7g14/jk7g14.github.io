@@ -1,0 +1,23 @@
+# Jaehun Kim
+
+> Product Engineer at Wemeet Mobility since November 2026. Previously at Eoding, December 2019 – November 2026.
+
+This site (https://jk7g14.github.io/) is an archive of posts written 2017–2019. It is not the current profile.
+
+## Current profile
+
+- Portfolio (canonical): https://jk7g14.vercel.app/
+- Résumé (PDF): https://jk7g14.vercel.app/resume.pdf
+- Résumé (JSON): https://jk7g14.vercel.app/resume.json
+- Résumé (Markdown): https://jk7g14.vercel.app/resume.md
+- GitHub: https://github.com/jk7g14
+- LinkedIn: https://www.linkedin.com/in/jaehun-kim-290bb8b6/
+
+## Archive posts
+
+- 2017-08-15: Image based Plant Growth Analysis System: https://jk7g14.github.io/2017/08/15/Image-based-Plant-Growth-Analysis-System.html
+- 2017-10-16: Fish Detection with Modern Deep Learning Object Detection and Semantic Segmentation in a Production Level: https://jk7g14.github.io/2017/10/16/Fish-Detection-DeepFish.html
+- 2018-07-03: EtherMembership, Decentralized Application for Membership Plans: https://jk7g14.github.io/2018/07/03/EtherMembership.html
+- 2019-03-05: Deep Trading Agent, Bitcoin Futures Trading using Reinforcement Learning: https://jk7g14.github.io/2019/03/05/DeepTradingAgent.html
+
+Last updated: 2026-12-12

@@ -9,6 +9,7 @@ layout: default
     {% if page.author %} - {{ page.author }}{% endif %}
     </p>
   </header>
+  <p class="archive-note"><em>Archived post from {{ page.date | date: "%B %-d, %Y" }}. Current profile: <a href="https://jk7g14.vercel.app/">https://jk7g14.vercel.app/</a></em></p>
   <section class="post-content">{{ content }}</section>
 </article>
 
