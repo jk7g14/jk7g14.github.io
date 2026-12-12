@@ -7,7 +7,7 @@ layout: null
     <title>Archive: {{ site.theme_settings.title | xml_escape }}</title>
     <atom:link href="{{ "/feed.xml" | prepend: site.baseurl | prepend: site.url }}" rel="self" type="application/rss+xml"/>
     <link>{{ site.url }}{{ site.baseurl }}/</link>
-    <description>{{ site.theme_settings.description | xml_escape }}</description>
+    <description>Archive of Jaehun Kim's 2017–2019 machine learning and blockchain posts. The author has been a Product Engineer at Wemeet Mobility since November 2026. Current profile: https://jk7g14.vercel.app/</description>
     <pubDate>{{ site.posts.first.date | date_to_rfc822 }}</pubDate>
     <lastBuildDate>{{ site.posts.first.date | date_to_rfc822 }}</lastBuildDate>
     {% for post in site.posts limit:15 %}
