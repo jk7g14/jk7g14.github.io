@@ -1,17 +1,40 @@
 ---
 layout: default
 ---
+{% include post-description.html %}
+{% assign post_date = page.date | date: "%B %-d, %Y" %}
 <article {% if page.feature-img %}class="feature-image"{% endif %}>
-  <header style="background-image: url('{{ site.baseurl }}/{{ page.feature-img }}')">
+  <header{% if page.feature-img %} style="background-image: url('{{ site.baseurl }}/{{ page.feature-img }}')"{% endif %}>
     <h1 class="title">{{ page.title }}</h1>
     <p class="meta">
-    {{ page.date | date: "%B %-d, %Y" }}
+    <time datetime="{{ page.date | date_to_xmlschema }}">{{ post_date }}</time>
     {% if page.author %} - {{ page.author }}{% endif %}
     </p>
   </header>
-  <p class="archive-note"><em>Archived post from {{ page.date | date: "%B %-d, %Y" }}. Current profile: <a href="https://jk7g14.vercel.app/">https://jk7g14.vercel.app/</a></em></p>
+  <p class="archive-note"><em>Archived post from {{ post_date }}. The author is now a Product Engineer at Wemeet Mobility.{% if page.maintained_copy %} Maintained copy: <a href="{{ page.maintained_copy }}">{{ page.maintained_copy }}</a>.{% endif %} Current profile: <a href="https://jk7g14.vercel.app/">https://jk7g14.vercel.app/</a></em></p>
   <section class="post-content">{{ content }}</section>
 </article>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": {{ page.title | jsonify }},
+  "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+  "inLanguage": "en",
+  "url": {{ page.url | prepend: site.baseurl | prepend: site.url | jsonify }},
+  "mainEntityOfPage": {% if page.maintained_copy %}{{ page.maintained_copy | jsonify }}{% else %}{{ page.url | prepend: site.baseurl | prepend: site.url | jsonify }}{% endif %},
+  "description": {{ archive_desc | jsonify }},
+  "creativeWorkStatus": "Archived",
+  "author": {
+    "@type": "Person",
+    "name": "Jaehun Kim",
+    "url": "https://jk7g14.vercel.app/",
+    "jobTitle": "Product Engineer",
+    "worksFor": { "@type": "Organization", "name": "Wemeet Mobility", "url": "https://wemeetmobility.com/" }
+  }
+}
+</script>
 
 <!-- Post navigation -->
 {% if site.theme_settings.post_navigation %}

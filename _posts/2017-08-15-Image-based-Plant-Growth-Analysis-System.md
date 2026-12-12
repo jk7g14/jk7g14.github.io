@@ -2,6 +2,7 @@
 layout: post
 title:  "Image based Plant Growth Analysis System"
 comments: true
+maintained_copy: https://jk7g14.vercel.app/archive/plant-growth/
 ---
 
 This project is the part of some Smart Farm Projects. It is developed by using TensorFlow open-source software and Python OpenCV. It took 2 months to finish the main module parts and 1 month for the Web UI. In this post, only the main module part will be described.

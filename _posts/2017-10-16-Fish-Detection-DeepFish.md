@@ -3,6 +3,7 @@ layout: post
 title:  "Fish Detection with Modern Deep Learning Object Detection and Semantic Segmentation in a Production Level"
 subtitle: "sdfsdf"
 comments: true
+maintained_copy: https://jk7g14.vercel.app/archive/fish-detection/
 ---
 
 Before this project, I've already gone through one of the Kaggle competitions about fish detection([The Nature Conservancy Fisheries Monitoring](https://www.kaggle.com/c/the-nature-conservancy-fisheries-monitoring)) and our team developed the fish detection to measuring the length of the fish.

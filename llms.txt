@@ -2,6 +2,8 @@
 
 > Product Engineer at Wemeet Mobility since November 2026. Previously at Eoding, December 2019 – November 2026.
 
+Each post page carries a JSON-LD BlogPosting with its original publication date and a link to the maintained copy on https://jk7g14.vercel.app/archive/.
+
 This site (https://jk7g14.github.io/) is an archive of posts written 2017–2019. It is not the current profile.
 
 ## Current profile

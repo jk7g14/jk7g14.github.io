@@ -16,24 +16,10 @@ layout: default
     </ul>
     <p>Last updated: 2026-12-12</p>
   </div>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Jaehun Kim",
-    "jobTitle": "Product Engineer",
-    "worksFor": { "@type": "Organization", "name": "Wemeet Mobility", "url": "https://wemeetmobility.com/" },
-    "url": "https://jk7g14.vercel.app/",
-    "sameAs": [
-      "https://github.com/jk7g14",
-      "https://www.linkedin.com/in/jaehun-kim-290bb8b6/",
-      "https://jk7g14.vercel.app/"
-    ]
-  }
-  </script>
+  {% include person-jsonld.html %}
   {% if site.theme_settings.header_text %}
-  <div class="call-out"
-  style="background-image: url('{{ site.baseurl }}/{{ site.theme_settings.header_text_feature_image }}')">
+  <div class="call-out"{% if site.theme_settings.header_text_feature_image %}
+  style="background-image: url('{{ site.baseurl }}/{{ site.theme_settings.header_text_feature_image }}')"{% endif %}>
     {{ site.theme_settings.header_text }}
   </div>
   {% endif %}

@@ -3,6 +3,7 @@ layout: post
 title:  "EtherMembership, Decentralized Application for Membership Plans"
 subtitle: "sdfsdf"
 comments: true
+maintained_copy: https://jk7g14.vercel.app/archive/ethermembership/
 ---
 
 These days, many big internet companies including Google, Facebook, Microsoft and Amazon are controlling the internet. For Starups, in my opinion, using Blockchain technology is the best way to compete with those giant internet companies because the major companies have the most money, computing power and all the data, and the Blockchain technology can be the solutions for all these problems. This is why I started to look up this technology and this may help the next generation of the Artificial Intelligenc. 

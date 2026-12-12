@@ -3,6 +3,7 @@ layout: post
 title:  "Deep Trading Agent, Bitcoin Futures Trading using Reinforcement Learning"
 subtitle: "sdfsdf"
 comments: true
+maintained_copy: https://jk7g14.vercel.app/archive/deep-trading-agent/
 ---
 
 Reinforcement Learning could be used in game areas, control system management, and many other areas. Trading assets can be considered as a game that Reninforcement Learning can be applied.
